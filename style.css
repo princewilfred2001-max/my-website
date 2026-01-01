@@ -1,0 +1,141 @@
+/* ===============================
+   RESPONSIVE DESIGN
+================================ */
+
+@media (max-width: 1024px) {
+    nav {
+        padding: 20px;
+    }
+
+    .nav-links {
+        gap: 30px;
+    }
+
+    section {
+        padding: 100px 30px;
+    }
+}
+
+@media (max-width: 768px) {
+    header {
+        position: relative;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .hero {
+        padding: 140px 20px 80px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .services-grid,
+    .portfolio-grid,
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo {
+        font-size: 26px;
+    }
+
+    .hero-tag {
+        font-size: 12px;
+        padding: 10px 22px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    footer {
+        padding: 40px 20px;
+    }
+}
+
+/* ===============================
+   UTILITY FIXES
+================================ */
+
+a {
+    color: inherit;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+/* ===============================
+   SMOOTH SCROLL
+================================ */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===============================
+   SELECTION COLOR
+================================ */
+
+::selection {
+    background: var(--primary);
+    color: var(--dark);
+}
+
+/* ===============================
+   SCROLLBAR (CHROME / EDGE)
+================================ */
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--darker);
+}
+
+::-webkit-scrollbar-thumb {
+    background: linear-gradient(var(--primary), var(--accent));
+    border-radius: 10px;
+}
+
+/* ===============================
+   PERFORMANCE OPTIMIZATION
+================================ */
+
+.bg-animation,
+.grid-overlay,
+.floating-element {
+    will-change: transform;
+}
+
+/* ===============================
+   ACCESSIBILITY
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
